@@ -5,4 +5,4 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-![calebcv]({{ "/assets/images/cdt66_resume.pdf" | relative_url }})
+![calebcv]({{ "/assets/images/resume.png" | relative_url }})
