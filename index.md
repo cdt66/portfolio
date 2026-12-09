@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am studying biomedical engineering, hoping to combine mechanical and biological systems. I am looking for an internship in a sector intersecting those fields.
