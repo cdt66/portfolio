@@ -12,7 +12,7 @@ imagealt: None
 For class, we were asked to find a truss that met various requirements. I made a simple design using information from the internet to help supplement information from class, including the steel information and other formulas.
 
 Below are my calculations, with my design and reasoning. Thank you!
-![Photo of old radio]({{ "/assets/images/truss2.png" | relative_url }}){: .inline-image-l}
-![Photo of old radio]({{ "/assets/images/truss1.png" | relative_url }}){: .inline-image-l}
-![Photo of old radio]({{ "/assets/images/truss4.png" | relative_url }}){: .inline-image-l}
-![Photo of old radio]({{ "/assets/images/truss3.png" | relative_url }}){: .inline-image-l}
+![page1_calculations and fbd]({{ "/assets/images/truss2.png" | relative_url }}){: .inline-image-l}
+![page2_more work]({{ "/assets/images/truss1.png" | relative_url }}){: .inline-image-l}
+![page3]({{ "/assets/images/truss4.png" | relative_url }}){: .inline-image-l}
+![page4]({{ "/assets/images/truss3.png" | relative_url }}){: .inline-image-l}
