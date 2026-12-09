@@ -9,7 +9,9 @@ image: /assets/images/truss1
 imagealt: None
 ---
 
-For class, we were asked to find a truss that met various requirements. 
+For class, we were asked to find a truss that met various requirements. I made a simple design using information from the internet to help supplement information from class, including the steel information and other formulas.
+
+Below are my calculations, with my design and reasoning. Thank you!
 
 ![Shaded rendering of earlier version]({{ "/assets/images/truss1" | relative_url }}){: .inline-image-r style="width: 200px"}
 
