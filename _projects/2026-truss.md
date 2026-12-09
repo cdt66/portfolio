@@ -5,7 +5,7 @@ description: Statics Assignment
 technologies:
   - Statics
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/image1.jpg
+image: /assets/images/images1.jpg
 imagealt: None
 ---
 
