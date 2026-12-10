@@ -25,7 +25,9 @@ Below are my calculations, with my design and reasoning.
 
 Summary:
 This bridge is a Pratt Truss design, 2m tall, 12m across, using 48.3 x 2.6 members of A36 steel, total mass = 275 kg. The objective was to carry a 30kN pedestrian with FoS ≥ 2.0 and deflection ≤ 25mm with a light design.
+
 This bridge meets all requirements, FoS = 2.48, Deflection = 3.5mm, and is lighter than other designs using heavier members.
+
 Assumptions used: Identical trusses, self-weight is accounted for by a factor of 1.10, mass only accounts for the members, not any walkway, in addition to the assumptions from the problem parameters given.
 
 Thank you!
